@@ -31,7 +31,7 @@ Experiments will investigate:
 
 ## Documentation
 
-Please refer to the Wiki for detailed information about:
+Please refer to the [Wiki](https://github.com/melottiv/Multi-Omics-Data-Integration-through-GNN-/wiki) for detailed information about:
 
 - Project requirements and experimental design.
 - TCGA-BRCA data retrieval and preprocessing.
